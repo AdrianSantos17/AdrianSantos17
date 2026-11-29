@@ -47,12 +47,27 @@ exploring new technologies to solve problems.
 - Data Analysis and Machine Learning
 - Linux and Automation
 
-## Featured projects
+## Featured Projects
 
-- [Sinapsis](https://github.com/Vichitore7/sinapsis-v2)
-  — Collaborative hackathon project.
+### [Sinapsis v2](https://github.com/Vichitore7/sinapsis-v2)
 
-Currently building my professional portfolio.
+**Educational Web Platform | UniconHub Hackathon 2026**
+
+A gamified educational web application designed to help
+children under 15 develop mathematical skills through
+interactive learning, games and virtual pet care.
+
+- **Role:** Frontend Developer
+- **Team:** 5 members
+- **Event:** UniconHub Hackathon
+- **Date:** November 28, 2026
+- **Technologies:** HTML, JavaScript and JSON
+
+Contributed to frontend development as part of a
+collaborative software development team.
+
+[View project repository](https://github.com/Vichitore7/sinapsis-v2)
+
 
 ## Connect with me
 
